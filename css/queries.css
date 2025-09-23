@@ -147,7 +147,7 @@ It's better to use 'em'. */
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: all 0.5s ease-in;
+    transition: all 0.5s ease-in-out;
 
     /* Hide navigation */
     /* Solution1 */
