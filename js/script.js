@@ -7,6 +7,7 @@ function handleMenuClick() {
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Smooth scrolling animation with js
+const headerEl = document.querySelector(".header");
 const allLinks = document.querySelectorAll("a:link");
 
 allLinks.forEach(function (link) {
@@ -33,27 +34,36 @@ allLinks.forEach(function (link) {
   });
 });
 
-// Sticky navigation
-const sectionHeroEl = document.querySelector(".section-hero");
+// Sticky navigation - Style 1
+// const sectionHeroEl = document.querySelector(".section-hero");
 
-const obs = new IntersectionObserver(
-  function (entries) {
-    const ent = entries[0];
-    console.log(ent);
+// const obs = new IntersectionObserver(
+//   function (entries) {
+//     const ent = entries[0];
+//     console.log(ent);
 
-    if (!ent.isIntersecting) {
-      document.body.classList.add("sticky");
-    }
+//     if (!ent.isIntersecting) {
+//       document.body.classList.add("sticky");
+//     }
 
-    if (ent.isIntersecting) {
-      document.body.classList.remove("sticky");
-    }
-  },
-  {
-    // In the viewport
-    root: null,
-    threshold: 0,
-    rootMargin: "-80px",
+//     if (ent.isIntersecting) {
+//       document.body.classList.remove("sticky");
+//     }
+//   },
+//   {
+//     // In the viewport
+//     root: null,
+//     threshold: 0,
+//     rootMargin: "-80px",
+//   }
+// );
+// obs.observe(sectionHeroEl);
+
+// Sticky navigation - Style 2
+window.addEventListener("scroll", (e) => {
+  if (window.pageYOffset > 0) {
+    headerEl.classList.add("nav-shadow");
+  } else {
+    headerEl.classList.remove("nav-shadow");
   }
-);
-obs.observe(sectionHeroEl);
+});
