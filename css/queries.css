@@ -136,7 +136,8 @@ It's better to use 'em'. */
   }
 
   .main-nav {
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
     position: absolute;
     top: 0;
     left: 0;
