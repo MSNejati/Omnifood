@@ -61,6 +61,7 @@
   background: none;
   cursor: pointer;
   display: none;
+  z-index: 1000;
 }
 
 /* .btn-mobile-nav:focus {
@@ -73,7 +74,7 @@
   color: #333;
 }
 
-.icon-mobile-nav:active{
+.icon-mobile-nav:active {
   color: #cf711f;
 }
 
